@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Insight · AI 资讯与工具站</title>
+  <meta name="description" content="汇集 GitHub、GitLab、Codeberg、Gitee、SourceHut、OpenJiuwen、Skill Atlas 等 AI 源站的最新资讯，覆盖视频生成、图像生成、Agent、大模型、3D、学习与 AI 功能。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" data-action="home">🤖 AI Insight</a>
+      <nav class="nav">
+        <a href="#" data-nav="modules">AI 模块</a>
+        <a href="#" data-nav="sources">信息来源</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">AI NEWS HUB</div>
+      <h1>AI 前沿<br><span>洞察</span></h1>
+      <p class="hero-desc">汇聚全球 AI 开源社区的最新资讯，覆盖视频生成、图像生成、Agent、AI 大模型、3D、AI 学习与 AI 功能。</p>
+      <div class="hero-stats">
+        <div class="stat"><b id="stat-news">0</b><span>资讯条目</span></div>
+        <div class="stat"><b id="stat-modules">0</b><span>功能模块</span></div>
+        <div class="stat"><b id="stat-sources">0</b><span>信息来源</span></div>
+      </div>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="🔍 搜索 AI 资讯关键词，如：视频生成 / Agent / 大模型 / 3D...">
+      </div>
+    </div>
+  </section>
+
+  <section class="container sources-section">
+    <h2 class="section-title">🔗 信息来源</h2>
+    <p class="section-sub">来自 GitHub、GitLab、Codeberg、Gitee、SourceHut、OpenJiuwen、Skill Atlas 等 AI 活跃社区</p>
+    <div id="source-chips" class="chips"></div>
+  </section>
+
+  <section id="view-modules" class="container">
+    <h2 class="section-title">🧩 AI 功能模块</h2>
+    <p class="section-sub">点击模块进入子版块，查看对应 AI 资讯</p>
+    <div id="module-grid" class="module-grid"></div>
+  </section>
+
+  <section id="view-module" class="container module-detail hidden">
+    <button id="back-btn" class="btn btn-ghost">← 返回模块列表</button>
+    <div id="module-header"></div>
+    <div id="sub-chips" class="chips"></div>
+    <h3 class="news-list-title">📰 AI 资讯</h3>
+    <div id="news-list" class="news-list"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>🤖 AI Insight · 汇集 GitHub / GitLab / Codeberg / Gitee / SourceHut / OpenJiuwen / Skill Atlas 上的 AI 前沿资讯</p>
+      <p class="footer-note">本站所有链接均指向开源项目或官方页面，仅供学习交流</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
